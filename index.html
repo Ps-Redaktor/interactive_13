@@ -1,0 +1,182 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bases: Foundation and Adhesion</title>
+  <style>
+    :root {
+      --primary: #0b1e33;
+      --secondary: #475569;
+      --accent: #3b82f6;
+      --bg: #f4f6f9;
+      --card-bg: #ffffff;
+      --border: #e2e8f0;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--bg);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--primary);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .table-container {
+      background: var(--card-bg);
+      max-width: 900px;
+      width: 100%;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+      margin-bottom: 25px;
+    }
+
+    header {
+      margin-bottom: 25px;
+      border-bottom: 2px solid var(--bg);
+      padding-bottom: 15px;
+    }
+
+    h1 {
+      font-size: 1.4rem;
+      letter-spacing: -0.02em;
+      color: var(--primary);
+      line-height: 1.2;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    thead th {
+      text-align: left;
+      padding: 12px 15px;
+      color: var(--secondary);
+      font-weight: 600;
+      text-transform: uppercase;
+      font-size: 0.75rem;
+      letter-spacing: 0.05em;
+      background: #fafbfc;
+    }
+
+    tbody td {
+      padding: 16px 15px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    .category-cell {
+      font-weight: 700;
+      color: var(--primary);
+      background: #fafbfc;
+      width: 20%;
+    }
+
+    .base-column {
+      width: 40%;
+    }
+
+    .highlight-title {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 5px;
+      color: var(--accent);
+      text-transform: uppercase;
+      font-size: 0.75rem;
+    }
+
+    /* Controls */
+    .controls {
+      width: 100%;
+      max-width: 900px;
+      display: flex;
+      justify-content: center;
+      padding-bottom: 30px;
+    }
+
+    .btn-download {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .btn-download:hover {
+      opacity: 0.9;
+      transform: translateY(-1px);
+    }
+
+    @media print {
+      body { background: white; padding: 0; }
+      .controls { display: none; }
+      .table-container { 
+        box-shadow: none; border: none; padding: 0; width: 100%; max-width: 100%; 
+      }
+      th, td { border: 1px solid #eee !important; }
+    }
+
+    @media (max-width: 700px) {
+      .table-container { padding: 15px; overflow-x: auto; }
+      table { min-width: 600px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="table-container">
+    <header>
+      <h1>Bases. Foundation and Adhesion</h1>
+    </header>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Category</th>
+          <th>Rubber Base</th>
+          <th>Hard Base</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="category-cell">What it is</td>
+          <td class="base-column">An elastic, sticky (tacky) material. After curing, it remains slightly tacky and requires removal of the dispersion layer.</td>
+          <td class="base-column">A dense, viscous material that cures into a hard, inflexible plate.</td>
+        </tr>
+        <tr>
+          <td class="category-cell">Properties</td>
+          <td>High flexibility, excellent adhesion to the natural nail, and medium strength. It absorbs impact well.</td>
+          <td>High final hardness, excellent resistance to breakage, and low elasticity.</td>
+        </tr>
+        <tr>
+          <td class="category-cell">Ideal for</td>
+          <td>Thin, flexible, or peeling nails. As a foundation under builder gel, hard gel, or polygel. For creating natural, elastic strengthening.</td>
+          <td>Creating a rigid frame for soft, “floating” nails. Strengthening the stress zone on long nails (especially square shapes). As a standalone coating for strong natural nails.</td>
+        </tr>
+        <tr>
+          <td class="category-cell">Not suitable for</td>
+          <td>Creating a rigid frame under high load or on long lengths.</td>
+          <td>Very thin or dry nails, as it may create excessive tension and lead to breakage.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="controls">
+    <button class="btn-download" onclick="window.print()">
+      Download Table (PDF)
+    </button>
+  </div>
+
+</body>
